@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusLock 🍅</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="header">
+  <h1>🍅 FocusLock</h1>
+    <p id="mode-label">Work Mode 🧠</p>
+  </div>
+  <div class="timer-container">
+    <div id="timer-display">00:07</div>
+  </div>
+  <div class="controls">
+    <button id="start" class="btn-primary">▶️ Start</button>
+    <button id="pause" class="btn-secondary">⏸ Pause</button>
+    <button id="reset" class="btn-secondary">🔁 Reset</button>
+  </div>
+  <div class="duration-settings">
+    <h3 class="settings-title">⏱️ Timer Settings</h3>
+    <div class="duration-input-group">
+      <label for="work-duration">🧠 Work Time (seconds)</label>
+      <input type="number" id="work-duration" min="1" max="3600" value="7">
+    </div>
+    <div class="duration-input-group">
+      <label for="break-duration">☕ Break Time (seconds)</label>
+      <input type="number" id="break-duration" min="1" max="3600" value="7">
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
